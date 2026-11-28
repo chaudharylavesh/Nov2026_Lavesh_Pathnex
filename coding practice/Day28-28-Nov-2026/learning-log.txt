@@ -1,0 +1,15 @@
+DevSecOps Fundamentals
+DevOps vs SecOps vs DevSecOps
+Shift-Left Security and Security-as-Code
+Secure Software Development Lifecycle (SSDLC)
+OWASP Top 10 and Threat Modelling
+SAST, DAST and Software Composition Analysis (SCA)
+Vulnerability Management and CVE/CVSS
+Secrets Detection using Gitleaks and TruffleHog
+Linux Hardening, Networking and TLS Security
+CI/CD Pipeline Security
+Docker and Container Image Security
+Kubernetes Security: RBAC, Network Policies and Falco
+Cloud Security and Infrastructure-as-Code Scanning
+SBOM, Software Supply Chain Security and Image Signing
+Compliance, Risk Assessment and Incident Response
